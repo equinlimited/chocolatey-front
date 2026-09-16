@@ -6,7 +6,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>front</id>
-    <version>3.73.0</version>
+    <version>3.77.0</version>
 
     <!-- Make it very clear this is not maintained by Front -->
     <title>Front (Install) - Unofficial (Community)</title>
@@ -25,9 +25,9 @@
     <packageSourceUrl>https://github.com/equinlimited/chocolatey-front</packageSourceUrl>
     <iconUrl>https://front.com/apple-icon.png</iconUrl>
     <releaseNotes><![CDATA[
-      ### Front 3.73.0
+      ### Front 3.77.0
 
-      - Updated package to Front version 3.73.0.
+      - Updated package to Front version 3.77.0.
       - Official Front release notes: https://community.front.com/desktop-release-notes-50
       ]]></releaseNotes>
 
